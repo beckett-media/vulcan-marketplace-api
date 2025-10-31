@@ -32,7 +32,7 @@
     "@nestjs/passport": "8.2.2",
     "@nestjs/platform-express": "8.0.0",
     "@nestjs/swagger": "5.2.0",
-    "@nestjs/typeorm": "8.0.3",
+    "@nestjs/typeorm": "8.1.4",
     "@pinata/sdk": "1.1.23",
     "amazon-cognito-identity-js": "5.2.9",
     "aws-sdk": "2.1160.0",
@@ -55,7 +55,7 @@
     "sqlite": "4.0.25",
     "sqlite3": "5.0.2",
     "swagger-ui-express": "4.3.0",
-    "typeorm": "0.2.45",
+    "typeorm": "0.3.27",
     "uuid": "8.3.2"
   },
   "devDependencies": {
